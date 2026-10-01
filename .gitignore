@@ -1,0 +1,10 @@
+build/
+build-release/
+bench_data/
+bench_results/perf_*.csv
+sources.txt
+tree.txt
+ctest.txt
+bench_run.txt
+run_info.txt
+create_sources_tree.sh

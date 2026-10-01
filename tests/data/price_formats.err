@@ -1,0 +1,5 @@
+Error: invalid price token '10.'
+Error: invalid price token '1.23456'
+Error: invalid price token '+5'
+Error: invalid price token '1e3'
+Error: invalid price token '--1'

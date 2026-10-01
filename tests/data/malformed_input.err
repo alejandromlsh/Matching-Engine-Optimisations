@@ -1,0 +1,23 @@
+Error: invalid or unknown msg_type token 'BADMESSAGE'
+Error: invalid or unknown msg_type token '9'
+Error: invalid or unknown msg_type token ''
+Error: invalid order_id token ''
+Error: invalid order_id token 'abc'
+Error: invalid order_id token '0'
+Error: invalid order_id token '-5'
+Error: invalid side token '2'
+Error: invalid quantity token '0'
+Error: invalid quantity token '4294967296'
+Error: invalid quantity token '1.5'
+Error: invalid price token 'abc'
+Error: invalid price token '100.12345'
+Error: invalid price token '100.'
+Error: invalid price token '1000000001'
+Error: invalid price token '1-0'
+Error: invalid price token ''
+Error: unexpected extra token after price: 7
+Error: invalid cancel order_id token ''
+Error: invalid cancel order_id token 'abc'
+Error: unexpected extra token on cancel: 6
+Error: trailing comma: 1,
+Error: trailing comma: 0,1,0,10,100,

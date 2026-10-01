@@ -1,0 +1,24 @@
+Language: Cpp
+BasedOnStyle: Google
+
+# Forzar el límite de caracteres por línea oficial de Google (80 caracteres)
+ColumnLimit: 100
+
+# Sangrado y espaciado estándar de Google
+IndentWidth: 2
+ContinuationIndentWidth: 4
+TabWidth: 2
+UseTab: Never
+
+# Mantener las llaves en la misma línea para funciones, bloques y namespaces
+BreakBeforeBraces: Attach
+
+# Añadir automáticamente líneas en blanco entre bloques de definición (Clang-Format 14+)
+SeparateDefinitionBlocks: Always
+
+# Permitir sentencias cortas de tipo 'if' en una sola línea (ej: if (a) return;)
+AllowShortIfStatementsOnASingleLine: true
+
+# Formato para C++ moderno
+Standard: Latest
+
